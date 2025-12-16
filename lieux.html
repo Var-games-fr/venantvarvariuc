@@ -1,0 +1,58 @@
+<!DOCTYPE HTML>
+<HTML LANG="fr">
+ <HEAD>
+  <META CHARSET="UTF-8">
+  <META NAME="VIEWPORT" CONTENT="WIDTH=DEVICE-WIDTH,INITIAL-SCALE=1.0">
+  <TITLE>VP.TOURS</TITLE>
+  <LINK REL="STYLESHEET" HREF="../css/lieux.css">
+  <SCRIPT>
+   function Page(selectPage) {const url=selectPage.value; if (url) {window.location.href=url}}
+  </SCRIPT>
+ </HEAD>
+ <BODY>
+  <NAV>
+   <H3>Profitez de nos offres pour Noël!</H3>
+   <TABLE>
+    <TR>
+	 <TD>
+	   <IMG SRC="../img/LOGO.png" ALT="Logo" HEIGHT="64"><BR>  Venez, Partez Faire Un Tour!
+	 </TD>
+	 <TD>
+	  <A HREF="index.html"> ⌂ </A>
+	 </TD>
+	 <TD>
+	  <FORM ACTION="lieux.html" METHOD="GET" ID="lieux">
+	   <INPUT TYPE="text" ID="lieu" NAME="lieu" PLACEHOLDER="Lieu..." FORM="lieux"></INPUT>
+	  </FORM>
+	 </TD>
+	 <TD>
+	  <BUTTON TYPE="submit" FORM="lieux"> Ò </BUTTON>
+	 </TD>
+	 <TD>
+	  <SELECT ID="monuments" ONCHANGE="Page(this)">
+	   <OPTION VALUE="">≡</OPTION>
+	   <OPTION VALUE="site1.html">Tour Eiffel</OPTION>
+	   <OPTION VALUE="site2.html">Musée Louvre</OPTION>
+	   <OPTION VALUE="site3.html">Statue Liberté</OPTION>
+	  </SELECT>
+	 </TD>
+	</TR>
+   </TABLE>
+  </NAV>
+  <MAIN>
+   <DIV>
+    <IMG SRC="../img/LOGO.png" ALT="Logo" HEIGHT="128">
+   </DIV>
+   <DIV>
+    En cours d'implémentation, veuillez réessayer plus tard.
+   </DIV>
+  </MAIN>
+  <FOOTER>
+   Responsable/Webmaster: VENANT Nicolas & VARVARIUC Aveli
+   <BR>
+   © 2025. Tous droits réservés – Hébergeur: IUT MEAUX, 17 rue Jablinot 77101 France
+   <BR>
+   SARL VP.Tours au capital social de 67 420,69 € – 88 allée du Sixt-Sève-Eunes 67420 France
+  </FOOTER>
+ </BODY>
+</HTML>

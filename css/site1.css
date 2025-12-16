@@ -1,0 +1,156 @@
+body{
+	
+}
+
+p{
+	font-family: Bahnschrift, sans-serif;
+	font-size: 18px;
+}
+header{
+	background-color: #e0e0e0;
+	padding: 30px;
+	display: flex;
+	border-radius: 30px;
+
+}
+.search{
+	width: 470px;
+	margin: 0 auto;
+	background-color: white;
+	border-radius: 20px;
+	padding: 8px;
+	transition: box-shadow 0.5s ease, background 0.5s ease;
+}
+.search:hover{
+	box-shadow: 0 0 30px rgb(3, 19, 252);
+	background: linear-gradient(
+	  135deg,
+	  #4f6bdc,
+	  #9b5de5,
+	  #f15bb5,
+	  #fee440
+	);
+}
+
+#searchbar{
+	border-radius: 15px;
+	width: 450px;
+	height: 30px;
+	margin: 0 auto;
+	border: 1px solid #6d706e;
+	background-color: white;
+	padding: 8px;
+
+	
+}
+
+.fade-slider {
+	position: relative;
+	width: 800px;
+	height: 400px;
+	border-radius: 30px;
+	margin: auto;
+	overflow: hidden;
+  }
+  
+  .fade-slider img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	opacity: 0;
+	animation: fade 12s infinite;
+  }
+  
+  .fade-slider img:nth-child(1) {
+	animation-delay: 0s;
+  }
+  .fade-slider img:nth-child(2) {
+	animation-delay: 4s;
+  }
+  .fade-slider img:nth-child(3) {
+	animation-delay: 8s;
+  }
+  
+  @keyframes fade {
+	0%   { opacity: 0; }
+	10%  { opacity: 1; }
+	30%  { opacity: 1; }
+	40%  { opacity: 0; }
+	100% { opacity: 0; }
+  }
+
+.container{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+  
+
+.images1{
+	display: block;
+	margin: 0 auto;
+}
+
+#header{
+	border: 2px solid #1056c7;
+	margin: auto;
+	padding: 5px;
+	text-align: center;
+	font-size: 50px;
+	width: 400px;
+	border-radius: 30px;
+	box-shadow: 0px 0px 15px rgb(22, 83, 181);
+	margin-top: 50px;
+	padding: auto;
+	background-color: #e0e0e0;
+}
+
+h2{
+	text-align: center;
+	font-size: 25px;
+	font-weight: bold;
+}
+.frame{
+	margin:  auto;
+	width: 600px;
+	border: 1px solid #bfbfbf;
+	background-color: #e0e0e0;
+	border-radius: 30px;
+	padding: 30px;
+	transition: transform 0.5s ease, box-shadow 0.5s ease, background 3s ease;
+	transform: scale(0.8);
+}
+
+.cards{
+	justify-content: center;
+	display: flex;
+	margin-left: 300px;
+	margin-right: 300px;
+	
+}
+
+.frame:hover{
+	transform: scale(0.9);
+	box-shadow: 0 0 30px rgb(3, 19, 252);
+	background: linear-gradient(
+	  135deg,
+	  #4f6bdc,
+	  #9b5de5,
+	  #f15bb5,
+	  #fee440
+	);
+}
+
+
+a{
+	color: #18064b;
+}
+
+footer{
+	background-color: #e0e0e0;
+	padding: 10px;
+	font-size: 20px;
+	border-radius: 30px;
+}

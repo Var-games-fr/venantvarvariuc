@@ -1,0 +1,94 @@
+<!DOCTYPE HTML>
+<HTML LANG="fr">
+ <HEAD>
+  <META CHARSET="UTF-8">
+  <META NAME="VIEWPORT" CONTENT="WIDTH=DEVICE-WIDTH,INITIAL-SCALE=1.0">
+  <TITLE>VP.TOURS</TITLE>
+  <LINK REL="STYLESHEET" HREF="../css/index.css">
+  <SCRIPT>
+   function Page(selectPage) {const url=selectPage.value; if (url) {window.location.href=url}}
+  </SCRIPT>
+ </HEAD>
+ <BODY>
+  <NAV>
+   <H3>Profitez de nos offres pour Noël!</H3>
+   <TABLE>
+    <TR>
+	 <TD>
+	   <IMG SRC="../img/LOGO.png" ALT="Logo" HEIGHT="64"><BR>  Venez, Partez Faire Un Tour!
+	 </TD>
+	 <TD>
+	  <A HREF="index.html"> ⌂ </A>
+	 </TD>
+	 <TD>
+	  <FORM ACTION="lieux.html" METHOD="GET" ID="lieux">
+	   <INPUT TYPE="text" ID="lieu" NAME="lieu" PLACEHOLDER="Lieu..." FORM="lieux"></INPUT>
+	  </FORM>
+	 </TD>
+	 <TD>
+	  <BUTTON TYPE="submit" FORM="lieux"> Ò </BUTTON>
+	 </TD>
+	 <TD>
+	  <SELECT ID="monuments" ONCHANGE="Page(this)">
+	   <OPTION VALUE="">≡</OPTION>
+	   <OPTION VALUE="site1.html">Tour Eiffel</OPTION>
+	   <OPTION VALUE="site2.html">Musée Louvre</OPTION>
+	   <OPTION VALUE="site3.html">Statue Liberté</OPTION>
+	  </SELECT>
+	 </TD>
+	</TR>
+   </TABLE>
+  </NAV>
+  <MAIN>
+   <DIV></DIV>
+   <DIV></DIV>
+   <TABLE>
+    <TR>
+	 <TD>
+	  <H1>Bienvenue sur VP.TOURS</H1>
+      ✨ Chez VP.Tours, notre plus grand plaisir, c’est de partager avec vous notre passion et notre connaissance des destinations que nous proposons. Plutôt que de courir après le volume, nous avons choisi de privilégier la qualité et la proximité: venir vous rencontrer, échanger directement avec vous et répondre à vos attentes le plus rapidement possible.
+      <BR><BR>
+      🌍 Grâce à notre expérience, notre savoir-faire et notre disponibilité, nous vous garantissons des séjours où confort, sécurité et qualité des prestations sont au rendez-vous. Nos programmes ont été pensés pour correspondre aux envies de la majorité des voyageurs français, tout en respectant l’équilibre entre détente, visites et déplacements.
+      <BR><BR>
+      💡 Nos prix ne sont peut-être pas les plus bas, mais ils sont justes: ils reflètent des prestations fiables, sans mauvaises surprises. Et comme chaque voyage est unique, nous sommes à votre écoute pour adapter nos programmes ou en créer de nouveaux selon vos souhaits.
+      <BR><BR>
+      👋 Alors, qu'attendez-vous? Contactez-nous, et construisons ensemble le voyage qui vous ressemble. <STRONG>À très bientôt, L’équipe VP.Tours.</STRONG>
+	 </TD>
+	 <TD>
+	  <H1>Réserver</H1>
+      <FORM METHOD="POST" ACTION="index.html">
+       <LABEL FOR="destination"><H3>Destination*</H3></LABEL>
+       <SELECT ID="destination" NAME="destination">
+        <OPTION VALUE="eiffel">Tour Eiffel</OPTION>
+        <OPTION VALUE="louvre">Musée Louvre</OPTION>
+        <OPTION VALUE="statue">Statue Liberté</OPTION>
+       </SELECT>
+       <LABEL FOR="nom"><H3>Nom*</H3></LABEL>
+       <INPUT TYPE="text" ID="nom" NAME="nom" PLACEHOLDER="Nom" REQUIRED></INPUT>
+       <LABEL FOR="prenom"><H3>Prénom*</H3></LABEL>
+       <INPUT TYPE="text" ID="prenom" NAME="prenom" PLACEHOLDER="Prénom" REQUIRED></INPUT>
+	   <LABEL FOR="tel"><H3>Téléphone*</H3></LABEL>
+       <INPUT TYPE="tel" ID="tel" NAME="tel" PATTERN="0[6-7][0-9]{8}" TITLE="Entrez un numéro de téléphone mobile français. (06 ou 07 suivi de 8 chiffres)" PLACEHOLDER="Téléphone" REQUIRED></INPUT>
+	   <LABEL FOR="email"><H3>E-mail</H3></LABEL>
+       <INPUT TYPE="email" ID="email" NAME="email" PLACEHOLDER="E-mail"></INPUT>
+	   <LABEL FOR="emails"><H3>Recevoir Offres Par E-mail</H3></LABEL>
+       <INPUT TYPE="checkbox" ID="emails" NAME="emails" CHECKED></INPUT>
+	   <BR>
+	   <INPUT TYPE="reset" VALUE="Effacer"><INPUT TYPE="submit" VALUE="Envoyer">
+      </FORM>
+	 </TD>
+	</TR>
+   </TABLE>
+   <BR>
+   <BR>
+   <BR>
+  </MAIN>
+  <FOOTER>
+   Responsable/Webmaster: VENANT Nicolas & VARVARIUC Aveli
+   <BR>
+   © 2025. Tous droits réservés – Hébergeur: IUT MEAUX, 17 rue Jablinot 77101 France
+   <BR>
+   SARL VP.Tours au capital social de 67 420,69 € – 88 allée du Sixt-Sève-Eunes 67420 France
+  </FOOTER>
+ </BODY>
+</HTML>

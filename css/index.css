@@ -1,0 +1,69 @@
+@keyframes Offre {0%,100% {COLOR:transparent} 50% {COLOR:#ffffff}}
+
+@keyframes Images {0%,100% {BACKGROUND:url('../img/TE.jpg');BACKGROUND-REPEAT:no-repeat;BACKGROUND-SIZE:cover} 33% {BACKGROUND:url('../img/L.jpg');BACKGROUND-REPEAT:no-repeat;BACKGROUND-SIZE:cover} 66% {BACKGROUND:url('../img/SL.jpg');BACKGROUND-REPEAT:no-repeat;BACKGROUND-SIZE:cover;BACKGROUND-POSITION:center center}}
+
+BODY{FONT-FAMILY:Bahnschrift,sans-serif;FONT-SIZE:16px;TEXT-ALIGN:center;BACKGROUND-COLOR:#ff0000}
+
+NAV H3{MARGIN:0;PADDING:0;ANIMATION:Offre 2s infinite steps(1)}
+
+NAV{BACKGROUND:linear-gradient(0deg,rgba(174,0,0,1) 0%,rgba(255,0,0,1) 100%);PADDING:0;MARGIN:0px 8px 0px 0px;FONT-SIZE:32px;POSITION:fixed;top:0%}
+
+NAV TD:nth-of-type(1){WIDTH:0%;TEXT-ALIGN:left;FILTER:invert(100%)}
+
+NAV A:nth-of-type(1){WIDTH:0%;FONT-SIZE:80px}
+
+NAV TD:nth-of-type(2){WIDTH:0%;TEXT-ALIGN:left}
+
+NAV A{TEXT-DECORATION:none;TRANSITION:text-shadow 0.5s ease;COLOR:#ffffff}
+
+NAV A:hover{TEXT-SHADOW:0px 0px 8px rgba(0,0,0,0.88)}
+
+NAV TD:nth-of-type(3){WIDTH:100%;TEXT-ALIGN:center;MIN-WIDTH:128px}
+
+NAV #lieu{WIDTH:100%;FONT-FAMILY:Bahnschrift,sans-serif;FONT-SIZE:32px;BORDER-RADIUS:16px;PADDING-TOP:16px;PADDING-BOTTOM:16px;BORDER:none;BACKGROUND:rgba(0,0,0,0.04);TEXT-ALIGN:center;COLOR:#ffffff}
+
+NAV #lieu::placeholder{COLOR:#ffffff}
+
+NAV TD:nth-of-type(4) BUTTON{FONT-SIZE:80px;TRANSITION:text-shadow 0.5s ease;COLOR:#ffffff;TRANSFORM:rotate(180deg) translateY(0.16em);BACKGROUND:none;BORDER:none;FONT-FAMILY:Bahnschrift,sans-serif}
+
+NAV TD:nth-of-type(4):hover BUTTON{TEXT-SHADOW:0px 0px 8px rgba(0,0,0,0.88);CURSOR:pointer}
+
+NAV SELECT{FONT-SIZE:80px;BACKGROUND:none;BORDER:none;APPEARANCE:none;COLOR:#ffffff;TRANSITION:text-shadow 0.5s ease;MAX-WIDTH:80px}
+
+NAV SELECT:hover{TEXT-SHADOW:0px 0px 8px rgba(0,0,0,0.88);CURSOR:pointer}
+
+NAV OPTION{BACKGROUND:rgb(174,0,0);TEXT-ALIGN:center;FONT-FAMILY:Bahnschrift,sans-serif}
+
+NAV OPTION:nth-of-type(n+2){FONT-SIZE:32px}
+
+MAIN DIV:nth-of-type(1){WIDTH:100%;HEIGHT:768px;BACKGROUND:url('../img/TE.jpg');ANIMATION:Images 16s infinite}
+
+MAIN DIV:nth-of-type(2){WIDTH:100%;HEIGHT:128px;BACKGROUND:linear-gradient(180deg,rgba(174,0,0,1) 0%,rgba(255,0,0,1) 100%)}
+
+MAIN TABLE{BORDER-SPACING:64px}
+
+MAIN TD{COLOR:#ffffff;TEXT-SHADOW:0px 0px 8px rgba(0,0,0,0.88);VERTICAL-ALIGN:top;FONT-SIZE:32px}
+
+MAIN TD:nth-of-type(1){TEXT-ALIGN:justify;TEXT-JUSTIFY:inter-word}
+
+MAIN H3, MAIN H1{MARGIN-BOTTOM:0;TEXT-ALIGN:center}
+
+MAIN FORM{BORDER:8px solid #ffffff;BORDER-RADIUS:16px;BOX-SHADOW:0px 0px 8px rgba(0,0,0,0.88);BACKGROUND:rgba(174,0,0,1);WIDTH:576px}
+
+MAIN LABEL:hover{CURSOR:pointer}
+
+MAIN SELECT, MAIN INPUT{BACKGROUND:rgba(255,0,0,1);BORDER:none;BORDER-RADIUS:16px;FONT-FAMILY:Bahnschrift,sans-serif;FONT-SIZE:32px;COLOR:#ffffff;TEXT-ALIGN:center;WIDTH:512px;HEIGHT:64px}
+
+MAIN SELECT:hover{CURSOR:pointer}
+
+MAIN INPUT::placeholder{COLOR:#ffffff}
+
+MAIN INPUT[TYPE="CHECKBOX"]{WIDTH:64px;ACCENT-COLOR:rgba(255,0,0,1)}
+
+MAIN INPUT[TYPE="CHECKBOX"]:hover{CURSOR:pointer}
+
+MAIN INPUT[TYPE="RESET"],MAIN INPUT[TYPE="SUBMIT"]{WIDTH:288px;BACKGROUND-COLOR:rgba(174,0,0,1)}
+
+MAIN INPUT[TYPE="RESET"]:hover,MAIN INPUT[TYPE="SUBMIT"]:hover{CURSOR:pointer;BACKGROUND-COLOR:rgba(255,0,0,1)}
+
+FOOTER{BACKGROUND:linear-gradient(0deg,rgba(174,0,0,1) 0%,rgba(255,0,0,1) 100%);COLOR:#ffffff;POSITION:fixed;bottom:0%;WIDTH:100%;TEXT-SHADOW:0px 0px 8px rgba(0,0,0,0.88)}
